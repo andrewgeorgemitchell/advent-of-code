@@ -15,7 +15,7 @@
     "allowSyntheticDefaultImports": true,
     "jsx": "react-jsx",
     "strictNullChecks": true,
-    "types": ["bun-types", "react"]
+    "types": ["bun", "react"]
   },
   "include": ["./**/*.ts", "./**/*.js", "./**/*.tsx"]
 }
